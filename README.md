@@ -1,6 +1,6 @@
 # Antripolo
-
 Accommodation Directory for Antipolo, Rizal · Group 2 · ICS-01-304A
+Antripolo is a website for finding places to stay in Antipolo, Rizal. Tourists, pilgrims, and families on a short getaway used to look for resorts, inns, and homestays on their own. 
 
 ## Project Links
 
