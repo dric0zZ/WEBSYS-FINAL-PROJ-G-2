@@ -2,22 +2,19 @@
 
 Accommodation Directory for Antipolo, Rizal · Group 2 · ICS-01-304A
 
-This guide shows how to **run** and **operate** the Antripolo web system on Windows, and how to put it online with a Cloudflare Tunnel. For the design, API, and database details, see the technical documentation in `docs/`.
-
-**Live demo (view-only):** https://dric0zz.github.io/WEBSYS-FINAL-PROJ-G-2/
-
 ## Project Links
 
 | Item | Link |
 |---|---|
-| 🎥 Video Demo | [Watch the Video Demo](https://drive.google.com/file/d/1Gcvw9zxmReyRXlofyvRiDLPK5GyyP_FK/view?usp=sharing) |
-| 📊 Presentation File | [View the Presentation](https://drive.google.com/file/d/1ud1wVFA4MgQEp_HmvrxFQAZyevgYlo_g/view?usp=sharing) |
-| 🌐 Live Demo (view-only) | [GitHub Pages](https://dric0zz.github.io/WEBSYS-FINAL-PROJ-G-2/) |
-| 📁 Source Code | [GitHub Repository](https://github.com/dric0zZ/WEBSYS-FINAL-PROJ-G-2) |
-| 📘 Technical Documentation | [Antripolo Technical Documentation](https://github.com/dric0zZ/WEBSYS-FINAL-PROJ-G-2/blob/main/Antripolo%20Technical%20Documentation.md) |
-| 📄 Other Documents | [docs/ folder](https://github.com/dric0zZ/WEBSYS-FINAL-PROJ-G-2/tree/main/docs) |
+| Video Demo | [Watch the Video Demo](https://drive.google.com/file/d/1Gcvw9zxmReyRXlofyvRiDLPK5GyyP_FK/view?usp=sharing) |
+| Presentation File | [View the Presentation](https://drive.google.com/file/d/1ud1wVFA4MgQEp_HmvrxFQAZyevgYlo_g/view?usp=sharing) |
+| Live Demo (view-only) | [GitHub Pages](https://dric0zz.github.io/WEBSYS-FINAL-PROJ-G-2/) |
+| Source Code | [GitHub Repository](https://github.com/dric0zZ/WEBSYS-FINAL-PROJ-G-2) |
+| Technical Documentation | [Antripolo Technical Documentation](https://github.com/dric0zZ/WEBSYS-FINAL-PROJ-G-2/blob/main/Antripolo%20Technical%20Documentation.md) |
+| Other Documents | [docs/ folder](https://github.com/dric0zZ/WEBSYS-FINAL-PROJ-G-2/tree/main/docs) |
 
 ---
+This guide shows how to **run** and **operate** the Antripolo web system on Windows, and how to put it online with a Cloudflare Tunnel. For the design, API, and database details, see the technical documentation in `docs/`.
 
 ## 1. Install the requirements (once)
 
