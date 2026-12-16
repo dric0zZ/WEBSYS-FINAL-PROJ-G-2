@@ -6,6 +6,16 @@ This guide shows how to **run** and **operate** the Antripolo web system on Wind
 
 **Live demo (view-only):** https://dric0zz.github.io/WEBSYS-FINAL-PROJ-G-2/
 
+## Project Links
+
+| Item | Link |
+|---|---|
+| 🎥 Video Demo | [Watch the Video Demo](https://drive.google.com/file/d/1Gcvw9zxmReyRXlofyvRiDLPK5GyyP_FK/view?usp=sharing) |
+| 📊 Presentation File | [View the Presentation](https://drive.google.com/file/d/1ud1wVFA4MgQEp_HmvrxFQAZyevgYlo_g/view?usp=sharing) |
+| 🌐 Live Demo (view-only) | [GitHub Pages](https://dric0zz.github.io/WEBSYS-FINAL-PROJ-G-2/) |
+| 📁 Source Code | [GitHub Repository](https://github.com/dric0zZ/WEBSYS-FINAL-PROJ-G-2) |
+| 📄 Documentation | [docs/ folder](docs/) |
+
 ---
 
 ## 1. Install the requirements (once)
