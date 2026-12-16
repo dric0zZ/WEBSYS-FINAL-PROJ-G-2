@@ -4,18 +4,16 @@ Antripolo is our accommodation directory website for Antipolo, Rizal. Users can 
 
 Group 2 | ICS-01-304A
 
-**Live demo (view-only):** https://dric0zz.github.io/WEBSYS-FINAL-PROJ-G-2/
-
 ## Project Links
 
 | Item | Link |
 |---|---|
-| 🎥 Video Demo | [Watch the Video Demo](https://drive.google.com/file/d/1Gcvw9zxmReyRXlofyvRiDLPK5GyyP_FK/view?usp=sharing) |
-| 📊 Presentation File | [View the Presentation](https://drive.google.com/file/d/1ud1wVFA4MgQEp_HmvrxFQAZyevgYlo_g/view?usp=sharing) |
-| 🌐 Live Demo (view-only) | [GitHub Pages](https://dric0zz.github.io/WEBSYS-FINAL-PROJ-G-2/) |
-| 📁 Source Code | [GitHub Repository](https://github.com/dric0zZ/WEBSYS-FINAL-PROJ-G-2) |
-| 📘 Technical Documentation | [Antripolo Technical Documentation](https://github.com/dric0zZ/WEBSYS-FINAL-PROJ-G-2/blob/main/Antripolo%20Technical%20Documentation.md) |
-| 📄 Other Documents | [docs/ folder](https://github.com/dric0zZ/WEBSYS-FINAL-PROJ-G-2/tree/main/docs) |
+| Video Demo | [Watch the Video Demo](https://drive.google.com/file/d/1Gcvw9zxmReyRXlofyvRiDLPK5GyyP_FK/view?usp=sharing) |
+| Presentation File | [View the Presentation](https://drive.google.com/file/d/1ud1wVFA4MgQEp_HmvrxFQAZyevgYlo_g/view?usp=sharing) |
+| Live Demo (view-only) | [GitHub Pages](https://dric0zz.github.io/WEBSYS-FINAL-PROJ-G-2/) |
+| Source Code | [GitHub Repository](https://github.com/dric0zZ/WEBSYS-FINAL-PROJ-G-2) |
+| Technical Documentation | [Antripolo Technical Documentation](https://github.com/dric0zZ/WEBSYS-FINAL-PROJ-G-2/blob/main/Antripolo%20Technical%20Documentation.md) |
+| Other Documents | [docs/ folder](https://github.com/dric0zZ/WEBSYS-FINAL-PROJ-G-2/tree/main/docs) |
 
 ## Features
 
@@ -64,8 +62,6 @@ This is the short version for anyone who already has Node.js, MariaDB, and Git i
 Things to remember:
 - Only one terminal is needed, since Express runs both the website and the API.
 - To check if the server and database are working, open http://localhost:3000/api/health
-- Don't double click `index.html`. It will only show demo mode.
-- Don't upload `.env` to GitHub.
 
 ---
 
