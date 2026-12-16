@@ -1,21 +1,77 @@
 # Antripolo
-Accommodation Directory for Antipolo, Rizal · Group 2 · ICS-01-304A
-Antripolo is a website for finding places to stay in Antipolo, Rizal. Tourists, pilgrims, and families on a short getaway used to look for resorts, inns, and homestays on their own. 
+
+Antripolo is our accommodation directory website for Antipolo, Rizal. Users can look for resorts, hotels, inns, and homestays, filter them by price and location, save their favorites, and compare listings. There is also an admin side where the admin can add, edit, verify, and delete listings. The website does not take bookings, users just contact the owner using the details on the listing.
+
+Group 2 | ICS-01-304A
+
+**Live demo (view-only):** https://dric0zz.github.io/WEBSYS-FINAL-PROJ-G-2/
 
 ## Project Links
 
 | Item | Link |
 |---|---|
-| Video Demo | [Watch the Video Demo](https://drive.google.com/file/d/1Gcvw9zxmReyRXlofyvRiDLPK5GyyP_FK/view?usp=sharing) |
-| Presentation File | [View the Presentation](https://drive.google.com/file/d/1ud1wVFA4MgQEp_HmvrxFQAZyevgYlo_g/view?usp=sharing) |
-| Live Demo (view-only) | [GitHub Pages](https://dric0zz.github.io/WEBSYS-FINAL-PROJ-G-2/) |
-| Source Code | [GitHub Repository](https://github.com/dric0zZ/WEBSYS-FINAL-PROJ-G-2) |
-| Technical Documentation | [Antripolo Technical Documentation](https://github.com/dric0zZ/WEBSYS-FINAL-PROJ-G-2/blob/main/Antripolo%20Technical%20Documentation.md) |
-| Other Documents | [docs/ folder](https://github.com/dric0zZ/WEBSYS-FINAL-PROJ-G-2/tree/main/docs) |
+| 🎥 Video Demo | [Watch the Video Demo](https://drive.google.com/file/d/1Gcvw9zxmReyRXlofyvRiDLPK5GyyP_FK/view?usp=sharing) |
+| 📊 Presentation File | [View the Presentation](https://drive.google.com/file/d/1ud1wVFA4MgQEp_HmvrxFQAZyevgYlo_g/view?usp=sharing) |
+| 🌐 Live Demo (view-only) | [GitHub Pages](https://dric0zz.github.io/WEBSYS-FINAL-PROJ-G-2/) |
+| 📁 Source Code | [GitHub Repository](https://github.com/dric0zZ/WEBSYS-FINAL-PROJ-G-2) |
+| 📘 Technical Documentation | [Antripolo Technical Documentation](https://github.com/dric0zZ/WEBSYS-FINAL-PROJ-G-2/blob/main/Antripolo%20Technical%20Documentation.md) |
+| 📄 Other Documents | [docs/ folder](https://github.com/dric0zZ/WEBSYS-FINAL-PROJ-G-2/tree/main/docs) |
 
-# Antripolo – Setup Guide
+## Features
+
+- Search listings by location and price, and filter by type and amenities
+- View the details of a listing (photos, price, rating, address, amenities, map)
+- Save favorites and compare two listings
+- Get directions to a listing
+- Light, dark, and system theme
+- Admin login to add, edit, verify, and remove listings (up to 5 photos each)
+- Listings not updated for more than 180 days show "Needs Verification"
+
+## Tech stack
+
+- HTML, CSS, and JavaScript for the frontend
+- Node.js and Express for the backend
+- MariaDB for the database
+- JWT for the admin login
+- GitHub Pages for the demo, and Cloudflare Tunnel to put the full system online
+
+## Project structure
+
+- `public/` - the frontend files
+- `server.js` - the server and API
+- `db.js` - the database connection
+- `db/` - database files
+- `scripts/` - setup and admin scripts
+- `docs/` - documentation
+- `.github/workflows/` - GitHub Pages demo
+- `.env.example` - sample `.env` file
+
+## Local development
+
+This is the short version for anyone who already has Node.js, MariaDB, and Git installed. The full steps are in the Setup Guide below.
+
+1. Start MariaDB.
+2. Clone the repo and install the packages:
+   ```
+   git clone https://github.com/dric0zZ/WEBSYS-FINAL-PROJ-G-2.git
+   cd WEBSYS-FINAL-PROJ-G-2
+   npm install
+   ```
+3. Copy `.env.example` to `.env` and fill it in (see Section 3).
+4. Run `npm run setup` to create the database, tables, listings, and admin account.
+5. Run `npm start` and open http://localhost:3000
+
+Things to remember:
+- Only one terminal is needed, since Express runs both the website and the API.
+- To check if the server and database are working, open http://localhost:3000/api/health
+- Don't double click `index.html`. It will only show demo mode.
+- Don't upload `.env` to GitHub.
+
 ---
-This guide shows how to **run** and **operate** the Antripolo web system on Windows, and how to put it online with a Cloudflare Tunnel. For the design, API, and database details, see the technical documentation in `docs/`.
+
+## Setup Guide
+
+This guide explains how to run and use the Antripolo system on Windows, and how to put it online with Cloudflare Tunnel. For the design, API, and database, check the technical documentation linked above.
 
 ## 1. Install the requirements (once)
 
@@ -36,7 +92,7 @@ npm install
 
 Tip: to open a terminal in a folder, click the File Explorer address bar, type `cmd`, and press Enter.
 
-## 3. Create your `.env` file (once)
+## 3. Create the `.env` file (once)
 
 ```
 copy .env.example .env
@@ -54,8 +110,8 @@ Copy the long text printed by the second command into `JWT_SECRET`. Fill in the 
 | `DB_PASS` | the MariaDB root password (not empty) |
 | `DB_NAME` | `antripolo` |
 | `JWT_SECRET` | the long random text (16+ characters) |
-| `ADMIN_EMAIL` | your admin email |
-| `ADMIN_PASSWORD` | your admin password (8+ characters, not `admin123`) |
+| `ADMIN_EMAIL` | the admin email |
+| `ADMIN_PASSWORD` | the admin password (8+ characters, not `admin123`) |
 | `PORT` | optional, default `3000` |
 
 Do not use the `#` character in any value (for example in a password). The `.env` loader treats `#` as the start of a comment and silently cuts the value there.
@@ -74,10 +130,10 @@ Expected output:
 Database "antripolo" is ready.
 Tables are ready.
 Seeded 12 listings.
-Admin account created for you@example.com.
+Admin account created for admin@example.com.
 ```
 
-This creates the database and tables, loads the 12 listings, and creates your admin account. It is safe to run again and never overwrites existing data.
+This creates the database and tables, loads the 12 listings, and creates the admin account. It is safe to run again and never overwrites existing data.
 
 ## 5. Run the system (every time)
 
@@ -89,13 +145,13 @@ Open **http://localhost:3000**. Keep the terminal open while using the site. Pre
 
 - Check that everything works: **http://localhost:3000/api/health** should show `{"ok":true}`.
 - Do not open `index.html` by double-clicking it. That only shows demo mode.
-- When you come back later: make sure MariaDB is running, open a terminal in the project folder, and run `npm start`. You do not need to repeat steps 1 to 4.
+- When coming back later: make sure MariaDB is running, open a terminal in the project folder, and run `npm start`. Steps 1 to 4 do not need to be repeated.
 
 ---
 
 ## 6. Put the system online with Cloudflare Tunnel (optional)
 
-The full system runs on your computer. A **Cloudflare Tunnel** lets other people open it from the internet over HTTPS, without changing router settings or opening ports. The database stays on your computer and is never exposed.
+The full system runs on the host computer. A **Cloudflare Tunnel** lets other people open it from the internet over HTTPS, without changing router settings or opening ports. The database stays on that computer and is never exposed.
 
 1. Do steps 1 to 5 first. The site must already work at http://localhost:3000.
 2. Install `cloudflared` (once):
@@ -111,9 +167,9 @@ The full system runs on your computer. A **Cloudflare Tunnel** lets other people
 5. The terminal prints an address ending in `trycloudflare.com`. Open it from any device to use the full system, including the real admin login.
 
 Good to know:
-- The site is online only while your computer is on, MariaDB is running, `npm start` is running, and the tunnel terminal is open. Press `Ctrl+C` in the tunnel terminal to take the site offline.
-- This quick tunnel gets a **new address every time** you start it. A permanent address needs a tunnel created in your Cloudflare account with your own domain (Cloudflare dashboard → Zero Trust → Networks → Tunnels), pointing to `http://localhost:3000`.
-- Photos uploaded by the admin are saved on your computer's disk.
+- The site is online only while the host computer is on, MariaDB is running, `npm start` is running, and the tunnel terminal is open. Press `Ctrl+C` in the tunnel terminal to take the site offline.
+- This quick tunnel gets a **new address every time** it is started. A permanent address needs a tunnel created in a Cloudflare account with its own domain (Cloudflare dashboard → Zero Trust → Networks → Tunnels), pointing to `http://localhost:3000`.
+- Photos uploaded by the admin are saved on the host computer's disk.
 - Share the address only with the people who need it, and use a strong `ADMIN_PASSWORD` because the login is now reachable from the internet.
 
 ---
@@ -135,7 +191,7 @@ A listing marked **Needs Verification** has not been updated for more than 180 d
 
 ### As the administrator
 
-1. Click **Admin** in the header and log in with your `ADMIN_EMAIL` and `ADMIN_PASSWORD`. The login lasts 2 hours.
+1. Click **Admin** in the header and log in with the `ADMIN_EMAIL` and `ADMIN_PASSWORD` from `.env`. The login lasts 2 hours.
 2. **Add:** press **Add listing**, fill in the form (name, type, price per night, address, contact number, rating, Facebook link, description, amenities), add up to 5 photos (JPEG, PNG, or WebP, 3 MB each), and save.
 3. **Edit:** choose **Edit** on a row, change the fields, and save.
 4. **Verify:** after confirming the details with the owner, press **Verify**. This sets "last updated" to today and removes the "Needs Verification" label.
@@ -150,7 +206,7 @@ npm run create-admin -- other@example.com "a strong password"
 
 ### Demo mode (GitHub Pages)
 
-The live demo has no server or database. All visitor features work. To try the admin panel, press **Admin** and use the demo login shown in the dialog (`admin@antripolo.demo` / `demo1234`). Demo changes are saved only in your own browser and can be undone with **Reset demo data**. For the real system, follow steps 1 to 5 (and Section 6 to put it online).
+The live demo has no server or database. All visitor features work. To try the admin panel, press **Admin** and use the demo login shown in the dialog (`admin@antripolo.demo` / `demo1234`). Demo changes are saved only in the browser being used and can be undone with **Reset demo data**. For the real system, follow steps 1 to 5 (and Section 6 to put it online).
 
 ---
 
@@ -180,11 +236,11 @@ The live demo has no server or database. All visitor features work. To try the a
 | `No admin account created` | `ADMIN_EMAIL` or `ADMIN_PASSWORD` is missing or too weak. Fix `.env` and run `npm run setup` again, or use `npm run create-admin`. |
 | Cannot log in as admin | Check the email and password in `.env`. Reset with `npm run create-admin -- email "new password"`. After 10 wrong attempts, wait about 15 minutes. |
 | Red banner: listings could not be loaded | Open `http://localhost:3000` (not the file), make sure `npm start` is running, and check `/api/health`. |
-| Yellow "Demo mode" note on my computer | You opened `index.html` as a file. Run `npm start` and use `http://localhost:3000`. |
+| Yellow "Demo mode" note on my computer | `index.html` was opened as a file. Run `npm start` and use `http://localhost:3000`. |
 | Listings are missing or wrong | Run `npm run setup:reset`. |
 | Photo upload fails | Use JPEG, PNG, or WebP, up to 5 photos and 3 MB each. |
 | `'cloudflared' is not recognized` | Install it with `winget install --id Cloudflare.cloudflared`, then open a new terminal. |
-| Cloudflare address shows error 502 or a blank page | The server is not running. Start `npm start` first, and make sure the tunnel points to the same port (`http://localhost:3000`, or your `PORT`). |
+| Cloudflare address shows error 502 or a blank page | The server is not running. Start `npm start` first, and make sure the tunnel points to the same port (`http://localhost:3000`, or the `PORT` set in `.env`). |
 | The Cloudflare address stopped working | A quick tunnel gets a new address each time. Restart the tunnel command and use the new address. |
 | Too many login attempts, even for one person, through the tunnel | Add `TRUST_PROXY=1` to `.env` and restart `npm start`. |
 | "My location" does nothing | Allow location access in the browser, or type the starting point. |
