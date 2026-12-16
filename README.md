@@ -1,4 +1,4 @@
-# Antripolo – Setup Guide
+# Antripolo
 
 Accommodation Directory for Antipolo, Rizal · Group 2 · ICS-01-304A
 
@@ -13,6 +13,7 @@ Accommodation Directory for Antipolo, Rizal · Group 2 · ICS-01-304A
 | Technical Documentation | [Antripolo Technical Documentation](https://github.com/dric0zZ/WEBSYS-FINAL-PROJ-G-2/blob/main/Antripolo%20Technical%20Documentation.md) |
 | Other Documents | [docs/ folder](https://github.com/dric0zZ/WEBSYS-FINAL-PROJ-G-2/tree/main/docs) |
 
+# Antripolo – Setup Guide
 ---
 This guide shows how to **run** and **operate** the Antripolo web system on Windows, and how to put it online with a Cloudflare Tunnel. For the design, API, and database details, see the technical documentation in `docs/`.
 
