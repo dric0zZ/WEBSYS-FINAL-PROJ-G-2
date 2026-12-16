@@ -569,3 +569,7 @@ Groups: A = reading and filtering, B = login and access control, C = adding, edi
 
 - Project proposal: *Accommodation Directory for Antipolo, Rizal*, Group 2, ICS-01-304A, Institute of Computer Studies, Rizal Technological University. [`docs/GROUP-2_Project_Proposal.pdf`](https://github.com/dric0zZ/WEBSYS-FINAL-PROJ-G-2/blob/main/docs/GROUP-2_Project_Proposal.pdf)
 - System architecture: Section 2 of this document.
+- Video Demo
+[Web Systems G2.mp4](https://drive.google.com/file/d/1Gcvw9zxmReyRXlofyvRiDLPK5GyyP_FK/view?usp=sharing)
+
+
